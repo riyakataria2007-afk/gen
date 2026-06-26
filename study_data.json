@@ -1,0 +1,128 @@
+[
+  {
+    "subject": "Artificial Intelligence",
+    "chapter": "Machine Learning",
+    "notes": "Machine Learning is a subset of Artificial Intelligence that enables computers to learn from data without being explicitly programmed.",
+    "topics": [
+      "Introduction",
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Reinforcement Learning",
+      "Model Evaluation"
+    ],
+    "roadmap": [
+      "Learn AI Fundamentals",
+      "Study Python Basics",
+      "Understand Machine Learning Concepts",
+      "Practice ML Algorithms",
+      "Work on Mini Projects",
+      "Build a Complete Project",
+      "Revise and Solve MCQs"
+    ],
+    "resources": [
+      "Andrew Ng Machine Learning Course",
+      "GeeksforGeeks Machine Learning",
+      "Scikit-Learn Documentation",
+      "Hands-On Machine Learning Book"
+    ]
+  },
+  {
+    "subject": "Data Structures",
+    "chapter": "Binary Search Tree",
+    "notes": "Binary Search Tree is a binary tree where the left child is smaller and the right child is greater than the parent node.",
+    "topics": [
+      "Tree Basics",
+      "BST Insertion",
+      "BST Deletion",
+      "Traversal",
+      "Searching"
+    ],
+    "roadmap": [
+      "Learn Tree Basics",
+      "Understand BST Properties",
+      "Practice Insert and Delete",
+      "Solve Coding Problems",
+      "Revision"
+    ],
+    "resources": [
+      "GeeksforGeeks BST",
+      "LeetCode Tree Problems",
+      "CLRS Book",
+      "Visualgo"
+    ]
+  },
+  {
+    "subject": "Python",
+    "chapter": "Functions",
+    "notes": "Functions are reusable blocks of code used to perform specific tasks.",
+    "topics": [
+      "Function Syntax",
+      "Arguments",
+      "Return Statement",
+      "Lambda Functions",
+      "Recursion"
+    ],
+    "roadmap": [
+      "Learn Python Basics",
+      "Practice Functions",
+      "Solve Coding Exercises",
+      "Mini Project",
+      "Revision"
+    ],
+    "resources": [
+      "Python Official Documentation",
+      "W3Schools Python",
+      "Real Python",
+      "Automate the Boring Stuff with Python"
+    ]
+  },
+  {
+    "subject": "Database Management System",
+    "chapter": "Normalization",
+    "notes": "Normalization is the process of organizing data to reduce redundancy and improve integrity.",
+    "topics": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "BCNF",
+      "Normalization Problems"
+    ],
+    "roadmap": [
+      "Learn DBMS Basics",
+      "Study Normalization",
+      "Practice SQL Queries",
+      "Solve Previous Year Questions",
+      "Revision"
+    ],
+    "resources": [
+      "GeeksforGeeks DBMS",
+      "Oracle SQL Documentation",
+      "W3Schools SQL",
+      "NPTEL DBMS"
+    ]
+  },
+  {
+    "subject": "Operating System",
+    "chapter": "Process Scheduling",
+    "notes": "Process scheduling determines which process gets CPU time for efficient execution.",
+    "topics": [
+      "FCFS",
+      "SJF",
+      "Priority Scheduling",
+      "Round Robin",
+      "Deadlock"
+    ],
+    "roadmap": [
+      "Study Process Management",
+      "Understand Scheduling Algorithms",
+      "Solve Numerical Problems",
+      "Revision"
+    ],
+    "resources": [
+      "Operating System Concepts Book",
+      "GeeksforGeeks OS",
+      "NPTEL Operating System",
+      "TutorialsPoint OS"
+    ]
+  }
+]

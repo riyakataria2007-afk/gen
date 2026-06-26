@@ -1,0 +1,102 @@
+[
+    {
+        "name": "Inception",
+        "category": "Science Fiction",
+        "price": 14.99,
+        "rating": 4.8,
+        "reviews": 5421,
+        "stock": "Available",
+        "description": "A mind-bending sci-fi thriller directed by Christopher Nolan. A skilled thief enters people's dreams to steal secrets, but his latest mission is to plant an idea into a target's subconscious. Known for its layered storytelling, visual effects, and emotional depth.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "The Dark Knight",
+        "category": "Action / Crime",
+        "price": 12.99,
+        "rating": 4.9,
+        "reviews": 6890,
+        "stock": "Available",
+        "description": "A superhero crime drama directed by Christopher Nolan featuring Batman’s battle against the Joker. Praised for its gripping story, intense performances, and unforgettable villain portrayal by Heath Ledger.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "Interstellar",
+        "category": "Science Fiction",
+        "price": 15.99,
+        "rating": 4.8,
+        "reviews": 4785,
+        "stock": "Available",
+        "description": "A visually stunning space epic where a group of astronauts travel through a wormhole in search of a new home for humanity. The film combines emotional storytelling with concepts of relativity, black holes, and survival.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "3 Idiots",
+        "category": "Comedy / Drama",
+        "price": 9.99,
+        "rating": 4.9,
+        "reviews": 7123,
+        "stock": "Available",
+        "description": "A popular Bollywood film about friendship, education pressure, and following your passion. It follows three engineering students and mixes humor with emotional moments and social commentary.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "Avengers: Endgame",
+        "category": "Action / Superhero",
+        "price": 16.99,
+        "rating": 4.7,
+        "reviews": 8530,
+        "stock": "Available",
+        "description": "The epic conclusion to Marvel’s Infinity Saga where the Avengers unite for one final battle against Thanos. Packed with action, emotion, and fan-favorite character moments.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "Dangal",
+        "category": "Sports / Drama",
+        "price": 10.99,
+        "rating": 4.8,
+        "reviews": 3984,
+        "stock": "Available",
+        "description": "An inspiring sports drama based on the true story of wrestler Mahavir Singh Phogat and his daughters. The movie focuses on discipline, training, family sacrifice, and women breaking barriers in sports.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "The Shawshank Redemption",
+        "category": "Drama",
+        "price": 11.99,
+        "rating": 4.9,
+        "reviews": 9201,
+        "stock": "Available",
+        "description": "A classic drama about hope, friendship, and perseverance inside a prison. The story follows Andy Dufresne as he forms a deep bond with fellow inmate Red while never giving up on freedom.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "Titanic",
+        "category": "Romance / Drama",
+        "price": 13.99,
+        "rating": 4.7,
+        "reviews": 6342,
+        "stock": "Available",
+        "description": "A romantic disaster film set aboard the RMS Titanic. It tells the love story of Jack and Rose against the backdrop of one of history’s most tragic maritime disasters.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "Zindagi Na Milegi Dobara",
+        "category": "Adventure / Drama",
+        "price": 10.49,
+        "rating": 4.6,
+        "reviews": 2840,
+        "stock": "Available",
+        "description": "A Bollywood road-trip film about three friends traveling across Spain, confronting fears, rediscovering themselves, and strengthening their bond through adventure and emotional growth.",
+        "warranty": "No Warranty"
+    },
+    {
+        "name": "The Lion King",
+        "category": "Animation / Family",
+        "price": 8.99,
+        "rating": 4.8,
+        "reviews": 5017,
+        "stock": "Available",
+        "description": "A beloved animated film about Simba, a young lion prince who must reclaim his place as king after tragedy and exile. It is known for its music, emotional story, and memorable characters.",
+        "warranty": "No Warranty"
+    }
+]
